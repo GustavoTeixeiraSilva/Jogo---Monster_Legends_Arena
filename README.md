@@ -1,59 +1,113 @@
-# 🐉 Monster Legends Arena
+ <div align="center">
 
-<h3 align="center">⚔️ ENTRE NA ARENA. ESCOLHA SEU MONSTRO. VENÇA A BATALHA! ⚔️</h3>
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,100:7B2FF7&height=180&section=header&text=Monster%20Legends%20Arena&fontSize=38&fontColor=ffffff&animation=fadeIn&fontAlignY=38" width="100%" />
 
-<p align="center">
-  Um jogo desenvolvido em Java, inspirado em batalhas estratégicas entre monstros.
-</p>
+  # 🐉 Monster Legends Arena
 
-<p align="center">
+  **Entre na arena, escolha seu monstro e vença a batalha!**
+
+  <br/>
+
   <img src="https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white" />
   <img src="https://img.shields.io/badge/POO-Programação%20Orientada%20a%20Objetos-blue?style=for-the-badge" />
-</p>
+  <img src="https://img.shields.io/badge/Game-Development-7B2FF7?style=for-the-badge&logo=gamepad&logoColor=white" />
+
+</div>
 
 ---
 
-## 🎮 Sobre o jogo
+## 🎮 Sobre o Projeto
 
-**Monster Legends Arena** é um jogo desenvolvido em Java que traz a experiência de batalhas entre monstros, combinando estratégia, habilidades e diferentes atributos dos personagens.
+**Monster Legends Arena** é um jogo desenvolvido em Java, inspirado em batalhas estratégicas entre monstros, trazendo uma experiência interativa que combina combate, habilidades e diferentes atributos dos personagens.
 
-O projeto foi criado com o propósito de aplicar conhecimentos de programação no desenvolvimento de um jogo, explorando conceitos de lógica e Programação Orientada a Objetos.
+O projeto foi desenvolvido com o objetivo de aplicar conhecimentos de programação na criação de um jogo, explorando lógica, organização de código e Programação Orientada a Objetos.
 
 ## ⚔️ Funcionalidades
 
-- 🐲 Sistema de personagens e monstros.
-- ⚔️ Mecânicas de batalha e combate.
-- 🔥 Atributos e habilidades dos personagens.
-- 🛡️ Estratégias de ataque e defesa.
-- 🎯 Interação e dinâmica de jogo.
+- 🐲 **Sistema de monstros:** personagens com diferentes características e atributos.
+- ⚔️ **Sistema de batalha:** mecânicas de combate entre monstros.
+- 🔥 **Habilidades:** utilização de recursos e habilidades durante as batalhas.
+- 🛡️ **Estratégia:** elementos de ataque e defesa.
+- 🎯 **Interatividade:** dinâmica de jogo e interação com o usuário.
 
-## 🛠️ Tecnologias utilizadas
+## 🛠️ Tecnologias Utilizadas
 
 | Tecnologia | Aplicação |
-|---|---|
-| ☕ Java | Desenvolvimento do jogo |
-| 🧩 POO | Organização e estruturação do código |
-| 💻 Git e GitHub | Versionamento e hospedagem do projeto |
+|:---:|---|
+| ☕ **Java** | Linguagem principal de desenvolvimento |
+| 🧩 **POO** | Organização e estruturação do código |
+| 💻 **Git e GitHub** | Versionamento e hospedagem do projeto |
 
-## 📚 Conceitos aplicados
+## 🧠 Conceitos de Programação Aplicados
+
+Durante o desenvolvimento, foram explorados conceitos fundamentais:
 
 - Lógica de programação.
 - Programação Orientada a Objetos.
-- Estruturação e organização de código.
+- Criação e utilização de classes e objetos.
+- Organização e estruturação de código.
 - Desenvolvimento de mecânicas de jogos.
+- Estruturação de funcionalidades e regras de negócio.
 
-## 🚀 Objetivo
+## 💻 Como Executar o Projeto
 
-Desenvolver um jogo utilizando Java, colocando em prática conhecimentos de programação, unindo criatividade, lógica e entretenimento.
+### Pré-requisitos
+
+- Java JDK instalado.
+- IDE compatível com Java (IntelliJ IDEA, Eclipse ou NetBeans).
+
+### Execução
+
+**1. Clone o repositório:**
+
+```bash
+git clone https://github.com/GustavoTeixeiraSilva/Monster-Legends-Arena.git
+```
+
+**2. Abra o projeto na sua IDE Java.**
+
+**3. Localize a classe principal do jogo.**
+
+**4. Execute a aplicação** para iniciar o Monster Legends Arena.
+
+## 🎯 Objetivo Acadêmico
+
+O objetivo deste projeto foi desenvolver um jogo utilizando Java, aplicando na prática os conhecimentos adquiridos em programação e Programação Orientada a Objetos.
+
+A experiência proporcionou o desenvolvimento de habilidades em lógica, estruturação de sistemas, organização de código e criação de experiências interativas.
 
 ## 👨‍💻 Desenvolvedor
 
-**Gustavo Henrique Teixeira da Silva**
+<div align="center">
+
+### Gustavo Henrique Teixeira da Silva
+
+**Estudante de Sistemas de Informação**
+
+Interessado em desenvolvimento de software, tecnologia, programação e criação de soluções computacionais.
+
+<br/>
+
+<a href="https://github.com/GustavoTeixeiraSilva">
+  <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
+</a>
+<a href="https://gustavoteixeirasilva.github.io/Portfolio-Gustavo/">
+  <img src="https://img.shields.io/badge/Portfólio-0F375B?style=for-the-badge&logo=googlechrome&logoColor=white" />
+</a>
+<a href="https://www.linkedin.com/in/gustavoteixeiratech/">
+  <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
+</a>
+
+</div>
 
 ---
 
-<p align="center">
-  Desenvolvido com ☕ Java e muita criatividade.
-  <br/>
-  ⭐ Obrigado por visitar o Monster Legends Arena!
-</p>
+<div align="center">
+
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,100:7B2FF7&height=100&section=footer" width="100%" />
+
+  **Desenvolvido com ☕ Java, criatividade e estratégia.**
+
+  <sub>Gustavo Teixeira | 2026</sub>
+
+</div>
