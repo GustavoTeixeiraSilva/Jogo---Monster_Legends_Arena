@@ -9,14 +9,13 @@
 <p align="center">
   <img src="https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white" />
   <img src="https://img.shields.io/badge/POO-Programação%20Orientada%20a%20Objetos-blue?style=for-the-badge" />
-  <img src="https://img.shields.io/badge/Status-Em%20Desenvolvimento-yellow?style=for-the-badge" />
 </p>
 
 ---
 
 ## 🎮 Sobre o jogo
 
-**Monster Legends Arena** é um projeto desenvolvido em Java que traz a experiência de um jogo de batalhas entre monstros, combinando estratégia, habilidades e diferentes atributos dos personagens.
+**Monster Legends Arena** é um jogo desenvolvido em Java que traz a experiência de batalhas entre monstros, combinando estratégia, habilidades e diferentes atributos dos personagens.
 
 O projeto foi criado com o propósito de aplicar conhecimentos de programação no desenvolvimento de um jogo, explorando conceitos de lógica e Programação Orientada a Objetos.
 
@@ -45,7 +44,7 @@ O projeto foi criado com o propósito de aplicar conhecimentos de programação 
 
 ## 🚀 Objetivo
 
-Desenvolver um jogo utilizando Java, colocando em prática conhecimentos de Engenharia de Software e programação, unindo criatividade, lógica e entretenimento.
+Desenvolver um jogo utilizando Java, colocando em prática conhecimentos de programação, unindo criatividade, lógica e entretenimento.
 
 ## 👨‍💻 Desenvolvedor
 
